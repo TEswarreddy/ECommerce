@@ -1,0 +1,57 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AdminMaster.master.cs" Inherits="ECommerce.MasterPages.AdminMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link href="~/Style/Main.css" rel="stylesheet" />
+    
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 20%;
+            height: 737px;
+        }
+        .auto-style2 {
+            height: 737px;
+        }
+        .auto-style3 {
+            height: 53px;
+            width: 1461px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server" >
+        <div id="header">
+            <h1>Eswar Mart</h1>
+        </div>
+        <div id="left" class="auto-style1">
+
+
+            <asp:BulletedList ID="adminList" runat="server" DisplayMode="HyperLink">
+                <asp:ListItem  Value="~/Admin/AddNewUser.aspx">AddNewUser</asp:ListItem>
+                <asp:ListItem Value="~/Admin/AllUsersList.aspx">All Users List</asp:ListItem>
+                <asp:ListItem Value="~/Admin/UpdateUser.aspx">UpdateExistingUser</asp:ListItem>
+                <asp:ListItem Value="~/Admin/SearchUserById.aspx">SearchUserByUsingID</asp:ListItem>
+                <asp:ListItem Value="~/Admin/SearchUserByName.aspx">Search User By Using Name</asp:ListItem>
+                <asp:ListItem Value="~/Admin/DeleteUser.aspx">DeleteUser</asp:ListItem>
+                
+            </asp:BulletedList>
+
+
+        </div>
+        <div id="main" >
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        
+    </form>
+        <div id="footer" class="auto-style3">
+            <p style="height: 61px">@TEswarreddy 2026</p>
+        </div>
+        
+    </body>
+</html>
